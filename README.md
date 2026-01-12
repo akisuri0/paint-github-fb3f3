@@ -1,1 +1,1 @@
-# paint-github-fb3f3
+# paint
